@@ -149,15 +149,13 @@ nav .links a.pill,.hero .cta a.pill:not(.ghost),.hellolinks a.pill:not(.ghost){c
 .card{background:var(--cream);border-radius:22px;padding:clamp(26px,3.5vw,36px) clamp(28px,3.8vw,38px)}
 .card svg.wave{width:36px;height:14px;display:block;margin-bottom:14px}
 #stack .card{position:relative}
-#stack .card h3{padding-right:58px}
+#stack .card h3{padding-right:54px}
 /* Skills and tools line in each thread card takes that thread's ribbon color */
 #stack .card:nth-child(1) p i span{color:var(--r1)!important}#stack .card:nth-child(2) p i span{color:var(--r2)!important}#stack .card:nth-child(3) p i span{color:var(--r3)!important}#stack .card:nth-child(4) p i span{color:var(--r4)!important}
 #stack .card p i span{font-weight:600}
 #stack .card p i{margin-top:1.3em}
-.card .appicon{position:absolute;top:clamp(20px,3vw,28px);right:clamp(20px,3vw,28px);display:grid;place-items:center;width:48px;height:48px;border-radius:13px;color:#fff;
-  background:linear-gradient(160deg,color-mix(in srgb,var(--c) 70%,#fff) 0%,var(--c) 55%,color-mix(in srgb,var(--c) 82%,#000) 100%);
-  box-shadow:inset 0 1px 0 rgba(255,255,255,.35),inset 0 -1px 0 rgba(0,0,0,.12),0 4px 10px color-mix(in srgb,var(--c) 30%,transparent)}
-.card .appicon svg{width:26px;height:26px}
+.card .appicon{position:absolute;top:clamp(20px,3vw,28px);right:clamp(20px,3vw,28px);display:block;width:44px;height:44px;color:var(--c)}
+.card .appicon svg{display:block;width:44px;height:44px;stroke-width:1.5}
 .card h3{font-size:1.1rem}
 .card p{color:var(--muted);font-size:1rem;margin-top:10px}
 .card p i{display:block;font-size:.95rem;margin-top:10px}
@@ -532,7 +530,7 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
       </div>
       <div class="card">
         <svg class="wave" viewBox="0 0 30 12" aria-hidden="true"><path d="M1 6 Q 8 12 15 6 T 29 6" fill="none" stroke="#8f6d22" stroke-width="2.4" stroke-linecap="round"></path></svg>
-        <span class="appicon" style="--c:var(--r2)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 8c2.5-3 5.5-3 8 0s5.5 3 8 0"/><path d="M3 13c2.5-3 5.5-3 8 0s5.5 3 8 0"/><path d="M3 18c2.5-3 5.5-3 8 0s5.5 3 8 0"/></svg></span>
+        <span class="appicon" style="--c:var(--r2)" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"><path d="M3 3v18h18"/><path d="M7 15l3.5-4 3 2.5L19 7"/><circle cx="19" cy="7" r="1.6" fill="currentColor" stroke="none"/></svg></span>
         <h3>Streaming data</h3>
         <p>Raw store activity turned into numbers a business can act on in minutes instead of overnight. <i><span style="color:var(--muted)">Databricks, Scala, PySpark, Python, and a lot of SQL on GCP.</span></i></p>
       </div>
