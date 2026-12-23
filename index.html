@@ -131,6 +131,8 @@ nav .links a.pill,.hero .cta a.pill:not(.ghost),.hellolinks a.pill:not(.ghost){c
 
 .loomband{height:200px;overflow:hidden;background:var(--cream);border-radius:22px;margin-top:clamp(28px,4vw,40px)}
 .loomband canvas{display:block;width:100%;height:100%;cursor:pointer}
+.loomband{position:relative}
+.loomhint{position:absolute;top:14px;right:16px;pointer-events:none;font:600 .7rem var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--muted);background:color-mix(in srgb,var(--cream) 80%,transparent);border:1px solid var(--rule);border-radius:980px;padding:5px 11px}
 .loomcap{font-size:.95rem;font-style:italic;color:var(--muted);text-align:center;margin:14px auto 0;padding-inline:20px}
 
 .bioband{background:var(--cream)}
@@ -513,7 +515,7 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
   <div class="shell">
     <p class="kicker">Areas of expertise</p>
     <h2 class="statement">Four threads, woven together.</h2>
-    <div class="loomband"><canvas class="loomcv" aria-label="Four engraved ribbons weaving across the page like the guilloché pattern on a banknote, one for each thread of Babu's work. Click to send a ripple through them."></canvas></div>
+    <div class="loomband"><canvas class="loomcv" aria-label="Four engraved ribbons weaving across the page like the guilloché pattern on a banknote, one for each thread of Babu's work. Click to send a ripple through them."></canvas><span class="loomhint" aria-hidden="true">Click to stir</span></div>
     <p class="loomcap">Four threads of one career, woven like the pattern on a banknote — engravers use it because it's hard to fake. Click to stir the loom.</p>
     <div class="cardgrid">
       <div class="card">
