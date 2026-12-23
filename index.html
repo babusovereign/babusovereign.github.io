@@ -113,9 +113,11 @@ nav .links a.pill,.hero .cta a.pill:not(.ghost),.hellolinks a.pill:not(.ghost){c
 .hero h1{font-size:clamp(1.85rem,6.2vw,3.05rem);font-weight:800;margin-top:8px}
 .hero .role{font-family:var(--ui);font-size:.8rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--goldtext);margin-top:18px}
 .hero .promise{font-style:italic;font-size:clamp(1.1rem,2.4vw,1.3rem);line-height:1.5;color:var(--green);margin-top:14px;max-width:46ch}
-.hero .certline{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:5px 16px 5px 6px;border-radius:980px;background:var(--cream);border:1px solid var(--rule);font:600 .82rem var(--ui);letter-spacing:.03em;color:var(--ink);text-decoration:none}
+.hero .certline{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:5px 16px 5px 6px;border-radius:980px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:600 .82rem var(--ui);letter-spacing:.03em;color:var(--ink);text-decoration:none}
 .hero .certline img{width:28px;height:28px;flex:none}
 .hero .certline:hover{border-color:var(--green);color:var(--green);text-decoration:none}
+:root[data-theme="dark"] .hero .certline{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero .certline{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16)}}
 .hero .cta{margin-top:34px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .sealwrap{justify-self:center}
 .portraitseal{display:block;width:min(300px,72vw);border:3px solid var(--seal);border-radius:50%;padding:6px;background:var(--cream)}
