@@ -147,6 +147,10 @@ nav .links a.pill,.hero .cta a.pill:not(.ghost),.hellolinks a.pill:not(.ghost){c
 .lcard .tag{font-family:var(--ui);font-size:.72rem;font-weight:500;letter-spacing:.14em;text-transform:uppercase;color:var(--darktag)}
 .lcard h3{font-size:1.1rem;margin-top:10px}
 .lcard p{color:var(--darkmuted);font-size:.97rem;margin-top:10px}
+.lcard{position:relative}
+.lcard .appicon{position:absolute;top:clamp(20px,3vw,28px);right:clamp(20px,3vw,28px);display:block;width:44px;height:44px;color:var(--c)}
+.lcard .appicon svg{display:block;width:44px;height:44px;stroke-width:1.5}
+.lcard h3{padding-right:54px}
 
 .jarcard{background:var(--paper);border-radius:24px;padding:clamp(30px,5vw,46px) clamp(32px,5.2vw,50px);display:grid;grid-template-columns:104px 1fr;gap:clamp(26px,4vw,40px);align-items:center;margin-top:clamp(36px,5vw,56px);--bg:var(--cream);--ink2:var(--ink)}
 .jarcard blockquote{margin:0;font-style:italic;font-size:1.3rem;font-weight:700;line-height:1.35;color:var(--goldtext)}
@@ -310,19 +314,19 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
 <section class="band darkband" id="work">
   <div class="shell">
     <div class="ledgergrid" style="margin-top:0">
-      <div class="lcard"><span class="tag">data</span><h3>Real-time store metrics for a national grocer</h3>
+      <div class="lcard"><span class="appicon" style="--c:#5fbf94" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 21h18"/><path d="M6 17v-5M10 17V8M14 17v-7M18 17V5"/><path d="M3 4l4 3 4-3 4 2 5-3"/></svg></span><span class="tag">data</span><h3>Real-time store metrics for a national grocer</h3>
         <p>Kafka into Databricks, served over GraphQL — live operational numbers for 2,000+ stores, rolled up from store to district to division.</p></div>
-      <div class="lcard"><span class="tag">payments</span><h3>Card tokenization in an online payment gateway</h3>
+      <div class="lcard"><span class="appicon" style="--c:#d3af5c" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="16" height="11" rx="2"/><path d="M2 9h16M5 13h4"/><rect x="14" y="14" width="8" height="7" rx="1.5"/><path d="M16 14v-2a2 2 0 0 1 4 0v2"/></svg></span><span class="tag">payments</span><h3>Card tokenization in an online payment gateway</h3>
         <p>Tokenized the whole purchase path so no service held a real card number.</p></div>
-      <div class="lcard"><span class="tag">payments</span><h3>Point-of-sale and payment operations</h3>
+      <div class="lcard"><span class="appicon" style="--c:#d3af5c" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M6 2h12v20l-2-1.5-2 1.5-2-1.5-2 1.5-2-1.5L6 22z"/><path d="M9 7h6M9 11h6M9 15h3"/></svg></span><span class="tag">payments</span><h3>Point-of-sale and payment operations</h3>
         <p>Store POS transactions — purchases, refunds, receipts — and the tools agents use to issue card refunds and account credit. I handled payment operations and receipt processing, end to end.</p></div>
-      <div class="lcard"><span class="tag">systems</span><h3>Three years inside a national department store</h3>
+      <div class="lcard"><span class="appicon" style="--c:#86a7d8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9l1.5-5h15L21 9"/><path d="M3 9c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3c0 1.7 1.3 3 3 3s3-1.3 3-3"/><path d="M5 12v9h14v-9"/><path d="M10 21v-5h4v5"/></svg></span><span class="tag">systems</span><h3>Three years inside a national department store</h3>
         <p>Holiday-peak stability work — including a datastore migration under live traffic — then pricing, promotions, registry and personalization.</p></div>
-      <div class="lcard"><span class="tag">systems</span><h3>Fulfillment migration for an outdoor retailer</h3>
+      <div class="lcard"><span class="appicon" style="--c:#86a7d8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M2 7l7-4 7 4v8l-7 4-7-4z"/><path d="M2 7l7 4 7-4M9 11v8"/><path d="M16 11h3l3 3v4h-6"/><circle cx="18" cy="19" r="1.5"/></svg></span><span class="tag">systems</span><h3>Fulfillment migration for an outdoor retailer</h3>
         <p>Legacy warehouse and order management, re-platformed onto GCP microservices with MongoDB.</p></div>
-      <div class="lcard"><span class="tag">systems</span><h3>Search and product discovery for a multi-brand retailer</h3>
+      <div class="lcard"><span class="appicon" style="--c:#86a7d8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><circle cx="10.5" cy="10.5" r="6.5"/><path d="M15.5 15.5L21 21"/><path d="M8 10.5h5M10.5 8v5"/></svg></span><span class="tag">systems</span><h3>Search and product discovery for a multi-brand retailer</h3>
         <p>The services behind search, catalog feeds, inspiration boards and AI-powered related searches, across several well-known brands. Java and Spring Boot on Kubernetes, with Cassandra underneath.</p></div>
-      <div class="lcard"><span class="tag">systems</span><h3>The unglamorous tools that keep retail running</h3>
+      <div class="lcard"><span class="appicon" style="--c:#86a7d8" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.1L3 17.7 6.3 21l6.3-6.3a4 4 0 0 0 5.1-5.4l-2.6 2.6-2.4-.6-.6-2.4z"/></svg></span><span class="tag">systems</span><h3>The unglamorous tools that keep retail running</h3>
         <p>Photography workflow systems for product imagery at one apparel giant; demand-forecast extracts that decide store replenishment at the same one, years earlier. I built the extract architecture and the delivery pipeline around it.</p></div>
     </div>
   </div>
