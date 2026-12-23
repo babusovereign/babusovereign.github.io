@@ -113,11 +113,17 @@ nav .links a.pill,.hero .cta a.pill:not(.ghost),.hellolinks a.pill:not(.ghost){c
 .hero h1{font-size:clamp(1.85rem,6.2vw,3.05rem);font-weight:800;margin-top:8px}
 .hero .role{font-family:var(--ui);font-size:.8rem;font-weight:600;letter-spacing:.2em;text-transform:uppercase;color:var(--goldtext);margin-top:18px}
 .hero .promise{font-style:italic;font-size:clamp(1.1rem,2.4vw,1.3rem);line-height:1.5;color:var(--green);margin-top:14px;max-width:46ch}
-.hero .certline{display:inline-flex;align-items:center;gap:9px;margin-top:14px;padding:5px 16px 5px 6px;border-radius:980px;background:rgba(255,255,255,.16);border:1px solid rgba(255,255,255,.42);-webkit-backdrop-filter:blur(6px);backdrop-filter:blur(6px);font:600 .82rem var(--ui);letter-spacing:.03em;color:var(--ink);text-decoration:none}
-.hero .certline img{width:28px;height:28px;flex:none}
-.hero .certline:hover{border-color:var(--green);color:var(--green);text-decoration:none}
-:root[data-theme="dark"] .hero .certline{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16)}
-@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero .certline{background:rgba(255,255,255,.05);border-color:rgba(255,255,255,.16)}}
+.hero .certline{position:relative;display:inline-flex;align-items:center;gap:10px;margin-top:14px;padding:6px 18px 6px 6px;border-radius:980px;font:600 .82rem var(--ui);letter-spacing:.03em;color:var(--ink);text-decoration:none;
+  background:linear-gradient(135deg,rgba(255,255,255,.42),rgba(255,255,255,.14) 55%,rgba(255,255,255,.24));
+  border:1px solid rgba(255,255,255,.55);
+  -webkit-backdrop-filter:blur(18px) saturate(1.2);backdrop-filter:blur(18px) saturate(1.2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.75),inset 0 -1px 0 rgba(255,255,255,.18),0 6px 18px rgba(20,40,70,.16);
+  transition:transform .2s ease,box-shadow .2s ease}
+.hero .certline img{width:30px;height:30px;flex:none;filter:drop-shadow(0 1px 2px rgba(0,0,0,.18))}
+.hero .certline:hover{text-decoration:none;transform:translateY(-1px);box-shadow:inset 0 1px 0 rgba(255,255,255,.85),inset 0 -1px 0 rgba(255,255,255,.22),0 10px 24px rgba(20,40,70,.22)}
+:root[data-theme="dark"] .hero .certline{background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 55%,rgba(255,255,255,.09));border-color:rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.06),0 6px 18px rgba(0,0,0,.35)}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .hero .certline{background:linear-gradient(135deg,rgba(255,255,255,.16),rgba(255,255,255,.04) 55%,rgba(255,255,255,.09));border-color:rgba(255,255,255,.22);box-shadow:inset 0 1px 0 rgba(255,255,255,.28),inset 0 -1px 0 rgba(255,255,255,.06),0 6px 18px rgba(0,0,0,.35)}}
+@media (prefers-reduced-motion: reduce){.hero .certline{transition:none}.hero .certline:hover{transform:none}}
 .hero .cta{margin-top:34px;display:flex;gap:14px;align-items:center;flex-wrap:wrap}
 .sealwrap{justify-self:center}
 .portraitseal{display:block;width:min(300px,72vw);border:3px solid var(--seal);border-radius:50%;padding:6px;background:var(--cream)}
@@ -451,7 +457,7 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
       <p class="hi">Hi, I'm <span aria-hidden="true">👋🏽</span></p>
       <h1><span style="white-space:nowrap">Babu Sovereign</span><br>Perumalla</h1>
       <p class="role">Technical Lead · San Francisco Bay Area</p>
-      <a class="certline" href="#cert"><img src="/assets/ccarf-badge.webp" width="28" height="28" alt="" aria-hidden="true">Claude Certified Architect</a>
+      <a class="certline" href="#cert"><img src="/assets/ccarf-badge.webp" width="30" height="30" alt="" aria-hidden="true">Claude Certified Architect – Foundations</a>
       <p class="promise">I build systems that move money — and AI agents careful enough to be trusted near it.</p>
       <div class="cta">
         <a class="pill" href="#hello">Say hello</a>
