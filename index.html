@@ -41,7 +41,7 @@ footer .fr{white-space:nowrap}@media (max-width:600px){footer .fsep{display:none
    (big soft radii, tonal fills, air) that Babu picked from template references. */
 :root{
   --paper:#f3ecdf; --cream:#faf6ee; --ink:#2a2521; --muted:#625649; --rule:#d6cab0;
-  --green:#8e3826; --gold:#8f6d22; --goldtext:#7d6020; --seal:#9c3c2c; --sage:#ebe1cd;--morsel:#f3ecdf; --teal:#8e3826;
+  --green:#8e3826; --gold:#8f6d22; --goldtext:#7d6020; --seal:#9c3c2c; --sage:#ebe1cd;--morsel:#f4e8cc;--expertise:#e4e9ee;--buildsbg:#e2e8dc; --teal:#8e3826;
   --pilltext:#f6f6ee; --pullbtntext:#ffffff;
   --darkband:#2a2521; --darkcard:#3a322b; --darktext:#f6f6ee; --darkmuted:#b9ab99; --darktag:#d3af5c;
   --r1:#7b4b72; --r2:#8f6d22; --r3:#9c3c2c; --r4:#3d5a82;
@@ -51,7 +51,7 @@ footer .fr{white-space:nowrap}@media (max-width:600px){footer .fsep{display:none
 @media (prefers-color-scheme: dark){
   :root:not([data-theme="light"]){
     --paper:#0f1d17; --cream:#16261f; --ink:#e4e9db; --muted:#9aab9a; --rule:#2e4236;
-    --green:#5fbf94; --gold:#d3af5c; --goldtext:#d3af5c; --seal:#e08a74; --sage:#24352b;--morsel:#2f2915; --teal:#56c8ba;
+    --green:#5fbf94; --gold:#d3af5c; --goldtext:#d3af5c; --seal:#e08a74; --sage:#24352b;--morsel:#2f2915;--expertise:#121c27;--buildsbg:#24352b; --teal:#56c8ba;
     --pilltext:#0f1d17; --pullbtntext:#0f1d17;
     --darkband:#0b1510; --darkcard:#1d2d23; --darktext:#e4e9db; --darkmuted:#93a593; --darktag:#d3af5c;
     --r1:#5fbf94; --r2:#d3af5c; --r3:#e08a74; --r4:#86a7d8;
@@ -60,7 +60,7 @@ footer .fr{white-space:nowrap}@media (max-width:600px){footer .fsep{display:none
 }
 :root[data-theme="dark"]{
   --paper:#0f1d17; --cream:#16261f; --ink:#e4e9db; --muted:#9aab9a; --rule:#2e4236;
-  --green:#5fbf94; --gold:#d3af5c; --goldtext:#d3af5c; --seal:#e08a74; --sage:#24352b;--morsel:#2f2915; --teal:#56c8ba;
+  --green:#5fbf94; --gold:#d3af5c; --goldtext:#d3af5c; --seal:#e08a74; --sage:#24352b;--morsel:#2f2915;--expertise:#121c27;--buildsbg:#24352b; --teal:#56c8ba;
   --pilltext:#0f1d17; --pullbtntext:#0f1d17;
   --darkband:#0b1510; --darkcard:#1d2d23; --darktext:#e4e9db; --darkmuted:#93a593; --darktag:#d3af5c;
   --r1:#5fbf94; --r2:#d3af5c; --r3:#e08a74; --r4:#86a7d8;
@@ -268,7 +268,7 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
 #sky .hellolinks a.pill.ghost:hover{color:var(--darktag);border-color:var(--darktag)}
 #sky .fine{color:var(--darkmuted);max-width:640px;margin-inline:auto}
 #sky .fine a{color:var(--darktag)}
-#builds{background:var(--sage);padding-bottom:64px !important}
+#builds{background:var(--buildsbg);padding-bottom:64px !important}
 .duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px;margin-top:clamp(36px,5vw,56px)}
 @media (max-width:720px){.duo{grid-template-columns:1fr}}
 .duo .card .tag{font:600 .74rem var(--ui);letter-spacing:.16em;text-transform:uppercase;color:var(--goldtext)}
@@ -505,9 +505,9 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
     </div>
   </div>
 </section>
-<section class="band" id="stack">
+<section class="band" id="stack" style="background:var(--expertise)">
   <div class="shell">
-    <p class="kicker">What I do</p>
+    <p class="kicker">Areas of expertise</p>
     <h2 class="statement">Four threads, woven together.</h2>
     <div class="loomband"><canvas class="loomcv" aria-label="Four engraved ribbons weaving across the page like the guilloché pattern on a banknote, one for each thread of Babu's work. Click to send a ripple through them."></canvas></div>
     <p class="loomcap">Four threads of one career, woven like the pattern on a banknote — engravers use it because it's hard to fake. Click to stir the loom.</p>
@@ -534,6 +534,25 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
       </div>
     </div>
     <div class="hellolinks"><a class="pill" href="/ledger/">See the ledger</a></div>
+  </div>
+</section>
+<section class="band" id="builds">
+  <div class="shell">
+    <p class="kicker">Builds</p>
+    <h2 class="statement">And a few things I built at Claude events.</h2>
+    <div class="duo">
+      <a class="card" href="/builds/#sky" style="color:inherit;text-decoration:none">
+        <span class="tag">Live web · AI agent</span>
+        <h3>SkyWatch</h3>
+        <p>Every plane in the sky on one live map, and a Claude agent that tells you what each one is.</p>
+      </a>
+      <a class="card" href="/builds/#play" style="color:inherit;text-decoration:none">
+        <span class="tag">Game</span>
+        <h3>Robin Hoodwinked</h3>
+        <p>A silly medieval archery game. The thief always lies, everyone else tells the truth, and you settle it with a bow.</p>
+      </a>
+    </div>
+    <div class="hellolinks"><a class="pill" href="/builds/">See the builds</a></div>
   </div>
 </section>
 <section class="band" id="morsel" style="background:var(--morsel)">
@@ -576,25 +595,6 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
   </div>
 </section>
 
-<section class="band" id="builds">
-  <div class="shell">
-    <p class="kicker">Builds</p>
-    <h2 class="statement">And a few things I built at Claude events.</h2>
-    <div class="duo">
-      <a class="card" href="/builds/#sky" style="color:inherit;text-decoration:none">
-        <span class="tag">Live web · AI agent</span>
-        <h3>SkyWatch</h3>
-        <p>Every plane in the sky on one live map, and a Claude agent that tells you what each one is.</p>
-      </a>
-      <a class="card" href="/builds/#play" style="color:inherit;text-decoration:none">
-        <span class="tag">Game</span>
-        <h3>Robin Hoodwinked</h3>
-        <p>A silly medieval archery game. The thief always lies, everyone else tells the truth, and you settle it with a bow.</p>
-      </a>
-    </div>
-    <div class="hellolinks"><a class="pill" href="/builds/">See the builds</a></div>
-  </div>
-</section>
 
 
 <section class="band helloband" id="hello">
