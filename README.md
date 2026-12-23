@@ -17,6 +17,7 @@ Each page is one hand-written HTML file with its CSS and page-specific JS inline
 
 - `assets/theme.js`: the light/dark toggle button logic, shared by all three pages.
 - `assets/q5-day.webp`, `assets/q5-night.webp`: the nav-bar car (red Audi Q5 by day, white by night).
+- `assets/ccarf-badge.webp`: the Claude Certified Architect – Foundations badge (240×240, from Credly), shown in the home page's Now section and linked to its Credly verification page.
 
 ## Day/night theme
 

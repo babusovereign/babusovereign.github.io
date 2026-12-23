@@ -166,6 +166,12 @@ nav .links a.pill,.hero .cta a.pill:not(.ghost),.hellolinks a.pill:not(.ghost){c
 
 .trio{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px;margin-top:clamp(36px,5vw,56px)}
 .trio .card h3{font-size:1.1rem}
+.certcard{display:flex;align-items:center;gap:clamp(18px,3vw,28px);max-width:640px;margin:20px auto 0;background:var(--cream);border-radius:22px;padding:clamp(20px,3vw,28px) clamp(24px,3.5vw,34px)}
+.certcard img{width:96px;height:96px;flex:none}
+.certcard h3{font-size:1.1rem}
+.certcard p{color:var(--muted);font-size:1rem;margin-top:6px}
+.certcard a{font-weight:600;color:var(--green)}
+@media (max-width:600px){.certcard{flex-direction:column;text-align:center}}
 
 .helloband{background:var(--cream);text-align:center}
 .helloband .statement{font-size:clamp(1.8rem,4vw,2.5rem)}
@@ -568,6 +574,14 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
         <p>You'll find me at Bay Area meetups and tech events — usually in whatever conversation is about payments correctness, or about trusting agents with real work.</p>
       </div>
     </div>
+    <div class="certcard">
+      <img src="/assets/ccarf-badge.webp" width="96" height="96" alt="Claude Certified Architect – Foundations badge">
+      <div>
+        <h3>Claude Certified Architect – Foundations</h3>
+        <p>Issued by Anthropic, December 2026. Covers agentic architecture, Claude Code, prompt and structured-output design, tools and MCP, and context management.</p>
+        <p><a href="https://www.credly.com/badges/710f46ee-da27-460c-a1aa-33a349ae2222/public_url" target="_blank" rel="noopener">Verify on Credly</a></p>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -777,7 +791,7 @@ footer{padding:40px 20px 56px;text-align:center;color:var(--muted);font-size:.9r
 <script>
 (function(){
   if(window.matchMedia('(prefers-reduced-motion: reduce)').matches) return;
-  var els=document.querySelectorAll('.card,.lcard,.jarcard,.huntcard,.statement,.bioband .inner,.photocard');
+  var els=document.querySelectorAll('.card,.certcard,.lcard,.jarcard,.huntcard,.statement,.bioband .inner,.photocard');
   els.forEach(function(el){el.classList.add('reveal')});
   if(!('IntersectionObserver' in window)){els.forEach(function(el){el.classList.add('in')});return}
   var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{threshold:.12,rootMargin:'0px 0px -40px 0px'});
